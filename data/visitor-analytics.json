@@ -35,11 +35,20 @@
       "pageViews": 62,
       "desktopViews": 62,
       "mobileViews": 0
+    },
+    "2026-11-14": {
+      "date": "2026-11-14",
+      "uniqueVisitorIds": [
+        "v_d4g8nbt8b_mupdus30"
+      ],
+      "pageViews": 1,
+      "desktopViews": 1,
+      "mobileViews": 0
     }
   },
   "topPages": {
     "/products/sonicpulse-anc-studio-headphones": 23,
-    "/": 140,
+    "/": 141,
     "/register": 2,
     "/checkout": 135,
     "/products": 53,
